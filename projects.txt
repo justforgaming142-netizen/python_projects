@@ -1,0 +1,7 @@
+budget planner/btracker.py
+combine_txt_files/combine_files.py
+n-folders/n_files.py
+scripts_using_pathlib/pathsort.py
+scripts_using_pathlib/pcmdaort.py
+scripts_using_pathlib/remove items.py
+term_jrnl/jnrl_ui.py
